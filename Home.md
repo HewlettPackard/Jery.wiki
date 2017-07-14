@@ -1,4 +1,4 @@
-# Welcome to the Jery wiki!
+### Welcome to the Jery wiki!
 
 Please watch our tutorial videos 
 
